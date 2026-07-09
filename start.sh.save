@@ -1,0 +1,4 @@
+#!/bin/bash
+
+/opt/playit/playitd --socket-path ./playit.sock --secret-path ./playit.toml &
+java -jar server.jar nogui
